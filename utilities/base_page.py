@@ -7,7 +7,7 @@ class BasePage:
         self.driver = driver
 
 
-    def find(self, by_locator, description=""):
+    def find(self, by_locator, description):
         try:
             return self.driver.find_element(*by_locator)
         except Exception as e:

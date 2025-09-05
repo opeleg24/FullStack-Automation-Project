@@ -25,7 +25,7 @@ class Test_Web:
     @allure.description("This test verifies the site title and basic information that appears on the site header "
                         "section")
     def test_site_top_header_and_nav_information(self):
-        WebFlows.verify_top_title()
+        page.web_top_nav.verify_top_title()
         WebFlows.verify_site_basic_information()
 
     @allure.title("Test02: Verify site top nav social links")

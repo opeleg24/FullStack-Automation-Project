@@ -8,20 +8,21 @@ from extentions.ui_actions import UiActions
 import utilities.manage_pages as page
 import test_cases.conftest as conf
 from extentions.verifications import Verifications
+from utilities.base_page import BasePage
 from utilities.common_ops import read_csv, get_data, read_json_file
 
 
-class WebFlows:
+class WebFlows(BasePage):
     ####################################################################################################################
     # Function Name:verify_top_title
     # Function Description: This function verifies the site title using smart assertions
     # it extracts the site title from the top nav bar and compares it to the expected value ('TEL AVIV HOTEL')
     ####################################################################################################################
-    @staticmethod
-    @allure.step("Verify site title using smart assertions")
-    def verify_top_title():
-        Verifications.verify_soft_assert_equals(UiActions.get_text(page.web_top_nav.get_home_button()),
-                                                'TEL AVIV HOTEL')
+    # @staticmethod
+    # @allure.step("Verify site title using smart assertions")
+    # def verify_top_title():
+    #     Verifications.verify_soft_assert_equals(UiActions.get_text(page.web_top_nav.get_home_button()),
+    #                                             'TEL AVIV HOTEL')
 
     ####################################################################################################################
     # Function Name:verify_site_basic_information

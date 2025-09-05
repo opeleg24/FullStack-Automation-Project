@@ -24,8 +24,8 @@ class HotelForm(BasePage):
         super().__init__(driver)
         self.driver = driver
 
-    def get_error_message_email_field(self):
-        UiActions.click(self.find(self.error_message_email_field, "Error Message Email Field"))
+    # def get_error_message_email_field(self):
+    #     UiActions.click(self.fin
 
 
 
