@@ -12,12 +12,14 @@ from page_objects.web_objects.hotel_form import HotelForm
 from page_objects.web_objects.top_header import TopHeader
 from page_objects.web_objects.top_nav import TopNav
 from page_objects.web_objects.blog_pages import BlogPages
+from utilities.base_page import BasePage
 
 # Web Objects
 web_top_header = None
 web_hotel_form = None
 web_top_nav = None
 web_blog_pages = None
+web_page_page = None
 
 # Mobile Objects
 mobile_main_nav_section = None
@@ -47,6 +49,7 @@ class ManagePages:
         globals()['web_hotel_form'] = HotelForm(conf.driver)
         globals()['web_top_nav'] = TopNav(conf.driver)
         globals()['web_blog_pages'] = BlogPages(conf.driver)
+        globals()['web_page_page'] = BasePage(conf.driver)
 
     ####################################################################################################################
     # Function Name: init_electron_pages

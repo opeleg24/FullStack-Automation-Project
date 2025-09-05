@@ -144,7 +144,7 @@ class WebFlows:
     @staticmethod
     @allure.step("Filling in the form with an invalid email input and submitting the form")
     def negative_testing_send_hotel_form_email_field():
-        UiActions.click(page.web_top_nav.get_hotel_form_link())
+        UiActions.click(page.web_hotel_form.error_message_email_field)
         UiActions.clear_text(page.web_hotel_form.get_form_name())
         UiActions.update_text(page.web_hotel_form.get_form_name(), conf.faker.name())
         UiActions.clear_text(page.web_hotel_form.get_form_email())
